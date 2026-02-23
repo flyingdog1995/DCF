@@ -23,6 +23,24 @@ Next steps:
 
 This project requires an API key from financialmodelingprep. You can get one for FREE [here](https://intelligence.financialmodelingprep.com/pricing-plans?couponCode=halessi). Note, this is an affiliate link. If you choose to sign-up for a non-free version due to needing more requests, you will get a ***discount*** if you use my link! And, it helps to compensate me for my time on this project. Thank you. 
 
+### Front-end page (Streamlit)
+
+A browser-based interface is available via `app.py`. It wraps the existing DCF model and lets you configure assumptions in a sidebar.
+
+Install additional dependencies:
+
+```bash
+pip install streamlit pandas
+```
+
+Run the app:
+
+```bash
+streamlit run app.py
+```
+
+Then open the local URL shown in the terminal (usually `http://localhost:8501`).
+
 ### Basic usage
 
 As of now, command line arguments are used to parse parameters. See main.py for default values. Here is a description of the parameters: (as of now)
